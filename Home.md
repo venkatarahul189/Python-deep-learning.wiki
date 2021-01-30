@@ -10,3 +10,5 @@ Welcome to the Python-deep-learning wiki!
 
 ## 3. write a python program to find the wordcount in a file for each line and then print the output. Finally store the output back to the file.
    A. Here first i take a text as sample and in that i gave python course and deep learning course, after that i insert a for loop to take a separate lines and then i print the statement as python and i used \n for new line then i print the value of string as python course deep learning.
+  
+video link : https://drive.google.com/file/d/1FMnInk74_GWRkQoAfHGHUqKzwM0Yi8vy/view?usp=sharing
