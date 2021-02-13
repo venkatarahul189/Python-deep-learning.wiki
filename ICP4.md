@@ -1,4 +1,4 @@
-### video link ICP4 :- 
+### video link ICP4 :- https://youtu.be/zuuTfeEgPuw
 
 ## 1.Find the correlation between 'survived' and 'sex' column for the titanic use case in class. Do you think we should keep this feature?
 A. Here first i imported the pandas as pd and then i input the data function as train and test data after that i found the correlation between sex and survived to find the index, mean and sort values.
