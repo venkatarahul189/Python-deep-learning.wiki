@@ -1,4 +1,4 @@
-## Video Link:- 
+## Video Link:- https://drive.google.com/file/d/11Xr-oqKLTipIwoBm3RMAcZZ3DVCmSLd8/view?usp=sharing
 
 ## Question-1(Apply K means clustering in the data set)
 * Here first i removed null values by the mean.
